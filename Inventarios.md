@@ -1,8 +1,8 @@
-**## Activos Fijos**
+## Activos Fijos
 
 Tipos: Inmuebles, Maquinaria, Mobiliario, Equipo de Cómputo, Transportes, Otros, Software
 
-**## Productos**
+## Productos
 
 Clasificación: Materiales, Útiles y herramientas, Mercancía para venta
 
